@@ -13,3 +13,9 @@ Também, foram incluídos os ctl para os dados grib do ERA5
 
 /mnt/beegfs/julio.fernandez/ERA5/pressure
 
+
+
+Os dados grib das reanalises do ERA5 os converti para *.nc para facilitar a comparação com as previsões dos modelos MPAS e SHiELD, são disponíveis em:
+
+/mnt/beegfs/julio.fernandez/ERA5/pressure
+
