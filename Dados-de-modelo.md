@@ -17,7 +17,7 @@ Os dados estão interpolados para uma grade de 0.25 x 0.25 de lat/lon, compatív
 ------------------------------
 Informações extras:
 
-Para maiores informações sobre os experimentos, consulte: /pesq/dados/dmddados/gam/modelos/mpas/README.1st
+* Para maiores informações sobre os experimentos, consulte: /pesq/dados/dmddados/gam/modelos/mpas/README.1st
 
 * Os dados originalmente foram armazenados em 
 /mnt/beegfs/julio.fernandez/MPAS/bench/ASSESSMENT
