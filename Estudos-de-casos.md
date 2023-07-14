@@ -59,53 +59,53 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * GFS: 
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/BAHIA/GFS
 
-## * Variáveis disponíveis (CASES):
+## Variáveis disponíveis
 
-olrtoa
-rainc
-rainnc
-refl10cm_max
-refl10cm_1km
-refl10cm_1km_max
-precipw
-u10
-v10
-q2
-t2m
-th2m
-mslp
-relhum_200,250,500,700,850,925hPa
-dewpoint_200,250,500,700,850,925hPa
-temperature_200,250,500,700,850,925hPa
-height_200,250,500,700,850,925hPa
-uzonal_200,250,500,700,850,925hPa
-umeridional_200,250,500,700,850,925hPa
-w_200,250,500,700,850,925hPa
-vorticity_200,250,500,700,850,925hPa
-t_isobaric
-z_isobaric
-meanT_500_300
-cape
-cin
-lcl
-lfc
-srh_0_1km
-srh_0_3km
-uzonal_surface
-uzonal_1km
-uzonal_6km
-umeridional_surface
-umeridional_1km
-umeridional_6km
-temperature_surface
-dewpoint_surface
-updraft_helicity_max
-w_velocity_max
-wind_speed_level1_max
-t_oml
-t_oml_initial
-t_oml_200m_initial
-h_oml
-h_oml_initial
-hu_oml
-hv_oml
+* olrtoa
+* rainc
+* rainnc
+* refl10cm_max
+* refl10cm_1km
+* refl10cm_1km_max
+* precipw
+* u10
+* v10
+* q2
+* t2m
+* th2m
+* mslp
+* relhum_200,250,500,700,850,925hPa
+* dewpoint_200,250,500,700,850,925hPa
+* temperature_200,250,500,700,850,925hPa
+* height_200,250,500,700,850,925hPa
+* uzonal_200,250,500,700,850,925hPa
+* umeridional_200,250,500,700,850,925hPa
+* w_200,250,500,700,850,925hPa
+* vorticity_200,250,500,700,850,925hPa
+* t_isobaric
+* z_isobaric
+* meanT_500_300
+* cape
+* cin
+* lcl
+* lfc
+* srh_0_1km
+* srh_0_3km
+* uzonal_surface
+* uzonal_1km
+* uzonal_6km
+* umeridional_surface
+* umeridional_1km
+* umeridional_6km
+* temperature_surface
+* dewpoint_surface
+* updraft_helicity_max
+* w_velocity_max
+* wind_speed_level1_max
+* t_oml
+* t_oml_initial
+* t_oml_200m_initial
+* h_oml
+* h_oml_initial
+* hu_oml
+* hv_oml
