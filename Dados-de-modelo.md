@@ -17,8 +17,8 @@ Os dados estão interpolados para uma grade de 0.25 x 0.25 de lat/lon, compatív
 ------------------------------
 Informações extras:
 
-* Os dados do diretório:
+* Os dados originalmente foram armazenados em 
 /mnt/beegfs/julio.fernandez/MPAS/bench/ASSESSMENT
-foram copiados para o diretório:
+e posteriormente copiados para o diretório:
 /pesq/dados/dmddados/gam/modelos/mpas/ASSESSMENT
 
