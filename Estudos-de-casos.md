@@ -8,6 +8,8 @@ Reboita, Michelle Simoes et al. From a Shapiro-Keyser extratropical cyclone to t
 
 Foram realizadas simulações de até 240 horas de previsão (10 dias) para cada dia do período de simulação, partindo da condição inicial das 00:00 UTC.
 
+**Período da simulação:** 23/06/2021 a 28/06/2021
+
 ### Dados do modelo MPAS
 Disponíveis em:
 /pesq/dados/dmddados/gam/modelos/mpas/CASES/RAONI
@@ -16,9 +18,6 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 /pesq/dados/dmddados/gam/modelos/mpas/CASES/RAONI/ERA5
 * GFS
 /pesq/dados/dmddados/gam/modelos/mpas/CASES/RAONI/GFS
-
-Período da rodada:
-2021/06/23 00:00 UTC a 2021/06/28 00:00 UTC
 
 ### Dados do modelo SHiELD
 Disponíveis em:
@@ -29,10 +28,7 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * GFS
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/RAONI/GFS
 
-Período da rodada:
-2021/06/23 00:00 UTC a 2021/06/28 00:00 UTC
 
-Foram realizadas simulações de até 240 horas de previsão (10 dias) para cada dia citado acima, com condição inicial das 00:00 UTC.
 
 ## Ciclone UBÁ
 
@@ -41,6 +37,8 @@ A tempestade subtropical Ubá foi o quarto ciclone a se formar no Oceano Atlânt
 https://en.wikipedia.org/wiki/Subtropical_Storm_Ub%C3%A1
 
 Foram realizadas simulações de até 240 horas de previsão (10 dias) para cada dia do período de simulação, partindo da condição inicial das 00:00 UTC.
+
+**Período da simulação:** 05/12/2021 a 09/12/2021
 
 ### Dados do modelo MPAS
 Disponíveis em:
@@ -51,8 +49,6 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * GFS: 
 /pesq/dados/dmddados/gam/modelos/mpas/CASES/BAHIA/GFS
 
-Período da simulação:
-2021/12/05 a 2021/12/09
 
 ### Dados do modelo SHiELD
 Disponíveis em:
@@ -62,6 +58,3 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/BAHIA/ERA5
 * GFS: 
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/BAHIA/GFS
-
-Período da rodada:
-2021/12/05 a 2021/12/09
