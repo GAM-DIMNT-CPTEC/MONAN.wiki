@@ -24,3 +24,14 @@ Informações extras:
 e posteriormente copiados para o diretório:
 /pesq/dados/dmddados/gam/modelos/mpas/ASSESSMENT
 
+
+* Os dados originalmente foram armazenados em
+/mnt/beegfs/julio.fernandez/FV3/bench/ASSESSMENT
+e posteriormente copiados para o diretório:
+pesq/dados/dmddados/gam/modelos/fv3/ASSESSMENT
+
+* Os dados originalmente foram armazenados em
+/mnt/beegfs/julio.fernandez/FV3/bench/CASES
+e posteriormente copiados para o diretório:
+pesq/dados/dmddados/gam/modelos/fv3/CASES
+
