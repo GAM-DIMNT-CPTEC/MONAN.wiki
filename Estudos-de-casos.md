@@ -66,10 +66,10 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * refl10cm_1km
 * refl10cm_1km_max
 * precipw
-* u10 - 10 metre U wind component [m s**-1]
-* v10 - 10 metre V wind component [m s**-1]
+* u10
+* v10
 * q2
-* t2m - 2 meter temperature [K]
+* t2m
 * th2m
 * mslp
 * relhum_200,250,500,700,850,925hPa
@@ -107,3 +107,55 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * h_oml_initial
 * hu_oml
 * hv_oml
+
+
+# Variáveis disponíveis
+
+* cape
+* cin
+* dewpoint_200,250,500,700,850,925hPa
+* dewpoint_surface
+* h_oml
+* h_oml_initial
+* height_200,250,500,700,850,925hPa  Geometric height interpolated to 200, 250, 500, 700, 850, 925 hPa [m]
+* hu_oml
+* hv_oml
+* lcl
+* lfc
+* meanT_500_300
+* mslp  Mean sea-level pressure  [Pa]
+* olrtoa  top-of-atmosphere outgoing longwave radiation flux  [W m**-2]
+* precipw  precipitable water   [kg m**-2]
+* q2  2-meter specific humidity  [kg kg**-1]
+* rainc  accumulated convective precipitation  [mm]
+* rainnc  accumulated total grid-scale precipitation  [mm]
+* refl10cm_1km
+* refl10cm_1km_max
+* refl10cm_max
+* relhum_200,250,500,700,850,925hPa
+* srh_0_1km
+* srh_0_3km
+* t_isobaric
+* t_oml
+* t_oml_200m_initial
+* t_oml_initial
+* t2m   2-meter temperature [K]
+* temperature_200,250,500,700,850,925hPa  Temperature vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [K]
+* temperature_surface
+* th2m  2-meter potential temperature  [K]
+* u10  10-meter zonal wind  [m s**-1]
+* umeridional_1km
+* umeridional_200,250,500,700,850,925hPa Reconstructed meridional wind at cell centers, vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [m s**-1]
+* umeridional_6km
+* umeridional_surface
+* updraft_helicity_max
+* uzonal_1km
+* uzonal_200,250,500,700,850,925hPa Reconstructed zonal wind at cell centers, vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [m s**-1]
+* uzonal_6km
+* uzonal_surface
+* v10  10-meter meridional wind  [m s**-1]
+* vorticity_200,250,500,700,850,925hPa
+* w_200,250,500,700,850,925hPa
+* w_velocity_max
+* wind_speed_level1_max
+* z_isobaric
