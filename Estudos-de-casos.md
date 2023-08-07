@@ -109,7 +109,7 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * hv_oml
 
 
-# Variáveis disponíveis
+# Variáveis disponíveis em ordem alfabética
 
 * cape
 * cin
