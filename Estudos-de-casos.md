@@ -66,10 +66,10 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * refl10cm_1km
 * refl10cm_1km_max
 * precipw
-* u10
-* v10
+* u10 - 10 metre U wind component [m s**-1]
+* v10 - 10 metre V wind component [m s**-1]
 * q2
-* t2m
+* t2m - 2 meter temperature [K]
 * th2m
 * mslp
 * relhum_200,250,500,700,850,925hPa
