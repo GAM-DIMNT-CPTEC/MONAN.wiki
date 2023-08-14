@@ -183,4 +183,65 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * umeridional_850hPa	umeridional_850hPa Reconstructed meridional wind at cell centers, vertically interpolated to 850 hPa    [m s**-1]
 * umeridional_925hPa	umeridional_925hPa Reconstructed meridional wind at cell centers, vertically interpolated to 925 hPa	[m s**-1]
 
-
+# MPAS Cases Bahia
+	olrtoa olrtoa top-of-atmosphere outgoing longwave radiation flux [W m**-2]
+	rainc rainc accumulated convective precipitation  [mm]
+	rainnc rainnc accumulated total grid-scale precipitation [mm]
+	precipw precipw precipitable water [K]g m**-2]
+	u10 	u10 10-meter zonal wind [m s**-1]
+	v10	v10 10-meter meridional wind [m s**-1]
+	q2	q2 2-meter specific humidity [K]g kg**-1]
+	t2m	t2m 2-meter temperature [K]
+	th2m	th2m 2-meter potential temperature [K]
+	mslp	mslp Mean sea-level pressure [Pa]
+	temperature_200hPa	temperature_200hPa Temperature vertically interpolated to 200 hPa [K]
+	temperature_250hPa	temperature_250hPa Temperature vertically interpolated to 250 hPa [K]
+	temperature_500hPa	temperature_500hPa Temperature vertically interpolated to 500 hPa [K]
+	temperature_700hPa	temperature_700hPa Temperature vertically interpolated to 700 hPa [K]
+	temperature_850hPa	temperature_850hPa Temperature vertically interpolated to 850 hPa [K]
+	temperature_925hPa	temperature_925hPa Temperature vertically interpolated to 925 hPa [K]
+	height_200hPa		height_200hPa Geometric height interpolated to 200 hPa [m] 	height_250hPa		height_250hPa Geometric height interpolated to 250 hPa [m]
+	height_500hPa		height_500hPa Geometric height interpolated to 500 hPa [m]
+	height_700hPa		height_700hPa Geometric height interpolated to 700 hPa [m]
+	height_850hPa
+		height_850hPa Geometric height interpolated to 850 hPa
+		height_850hPa [m
+	height_925hPa
+		height_925hPa Geometric height interpolated to 925 hPa
+		height_925hPa [m
+	uzonal_200hPa
+		uzonal_200hPa Reconstructed zonal wind at cell centers, vertically interpolated to 200 hPa
+		uzonal_200hPa [m s**-1]
+	uzonal_250hPa
+		uzonal_250hPa Reconstructed zonal wind at cell centers, vertically interpolated to 250 hPa
+		uzonal_250hPa [m s**-1]
+	uzonal_500hPa
+		uzonal_500hPa Reconstructed zonal wind at cell centers, vertically interpolated to 500 hPa
+		uzonal_500hPa [m s**-1]
+	uzonal_700hPa
+		uzonal_700hPa Reconstructed zonal wind at cell centers, vertically interpolated to 700 hPa
+		uzonal_700hPa [m s**-1]
+	uzonal_850hPa
+		uzonal_850hPa Reconstructed zonal wind at cell centers, vertically interpolated to 850 hPa
+		uzonal_850hPa [m s**-1]
+	uzonal_925hPa
+		uzonal_925hPa Reconstructed zonal wind at cell centers, vertically interpolated to 925 hPa
+		uzonal_925hPa [m s**-1]
+	umeridional_200hPa
+		umeridional_200hPa Reconstructed meridional wind at cell centers, vertically interpolated to 200 hPa
+		umeridional_200hPa [m s**-1]
+	umeridional_250hPa
+		umeridional_250hPa Reconstructed meridional wind at cell centers, vertically interpolated to 250 hPa
+		umeridional_250hPa [m s**-1]
+	umeridional_500hPa
+		umeridional_500hPa Reconstructed meridional wind at cell centers, vertically interpolated to 500 hPa
+		umeridional_500hPa [m s**-1]
+	umeridional_700hPa
+		umeridional_700hPa Reconstructed meridional wind at cell centers, vertically interpolated to 700 hPa
+		umeridional_700hPa [m s**-1]
+	umeridional_850hPa
+		umeridional_850hPa Reconstructed meridional wind at cell centers, vertically interpolated to 850 hPa
+		umeridional_850hPa [m s**-1]
+	umeridional_925hPa
+		umeridional_925hPa Reconstructed meridional wind at cell centers, vertically interpolated to 925 hPa
+		umeridional_925hPa [m s**-1]
