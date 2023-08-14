@@ -185,7 +185,7 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 
 # MPAS Cases Bahia
 olrtoa olrtoa top-of-atmosphere outgoing longwave radiation flux [W m**-2]
-	rainc rainc accumulated convective precipitation  [mm]
+rainc rainc accumulated convective precipitation  [mm]
 	rainnc rainnc accumulated total grid-scale precipitation [mm]
 	precipw precipw precipitable water [K]g m**-2]
 	u10 	u10 10-meter zonal wind [m s**-1]
