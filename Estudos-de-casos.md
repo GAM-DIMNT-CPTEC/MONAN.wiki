@@ -184,7 +184,7 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * umeridional_925hPa	umeridional_925hPa Reconstructed meridional wind at cell centers, vertically interpolated to 925 hPa	[m s**-1]
 
 # MPAS Cases Bahia
-	olrtoa olrtoa top-of-atmosphere outgoing longwave radiation flux [W m**-2]
+olrtoa olrtoa top-of-atmosphere outgoing longwave radiation flux [W m**-2]
 	rainc rainc accumulated convective precipitation  [mm]
 	rainnc rainnc accumulated total grid-scale precipitation [mm]
 	precipw precipw precipitable water [K]g m**-2]
