@@ -194,13 +194,9 @@ us surface u-wind [m/sec]
 * uzonal_925hPa	Reconstructed zonal wind at cell centers, vertically interpolated to 925 hPa [m s**-1]
 * v10 10-meter meridional wind [m s**-1]
 
-<!DOCTYPE html>
-
 <html>
 <body>
-
 Variáveis | FV3 | MPAS
--- | -- | --
 crain instantaneous categorical rain [number] |  |  
 dlwrf instantaneous sfc downward lw flux [w/m**2] |  |  
 dswrf instantaneous sfc downward sw flux [w/m**2] |  |  
@@ -282,6 +278,5 @@ vgrd10m 10 meter v wind [m/s] |  |  
 vs surface v-wind [m/sec] |  |  
 vtype vegetation type in integer 1-13 [number] |  |  
 weasd surface snow water equivalent [Kg/m**2] |  |  
-
 </body>
 </html>
