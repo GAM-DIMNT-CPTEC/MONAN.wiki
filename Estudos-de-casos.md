@@ -57,7 +57,9 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * GFS: 
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/BAHIA/GFS
 
+
 # Variáveis disponíveis no diretório do GAM na área DMDDADOS
+
 ## Variáveis para o FV3
 * crain instantaneous categorical rain [number]
 * dlwrf instantaneous sfc downward lw flux [w/m**2]
