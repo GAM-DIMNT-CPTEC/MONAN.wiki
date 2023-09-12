@@ -57,58 +57,8 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * GFS: 
 /pesq/dados/dmddados/gam/modelos/fv3/CASES/BAHIA/GFS
 
-
-# Variáveis disponíveis
-* cape
-* cin
-* dewpoint_200,250,500,700,850,925hPa
-* dewpoint_surface
-* h_oml
-* h_oml_initial
-* height_200,250,500,700,850,925hPa  Geometric height interpolated to 200, 250, 500, 700, 850, 925 hPa [m]
-* hu_oml
-* hv_oml
-* lcl
-* lfc
-* meanT_500_300
-* mslp  Mean sea-level pressure  [Pa]
-* olrtoa  top-of-atmosphere outgoing longwave radiation flux  [W m**-2]
-* precipw  precipitable water   [kg m**-2]
-* q2  2-meter specific humidity  [kg kg**-1]
-* rainc  accumulated convective precipitation  [mm]
-* rainnc  accumulated total grid-scale precipitation  [mm]
-* refl10cm_1km
-* refl10cm_1km_max
-* refl10cm_max
-* relhum_200,250,500,700,850,925hPa
-* srh_0_1km
-* srh_0_3km
-* t_isobaric
-* t_oml
-* t_oml_200m_initial
-* t_oml_initial
-* t2m   2-meter temperature [K]
-* temperature_200,250,500,700,850,925hPa  Temperature vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [K]
-* temperature_surface
-* th2m  2-meter potential temperature  [K]
-* u10  10-meter zonal wind  [m s**-1]
-* umeridional_1km
-* umeridional_200,250,500,700,850,925hPa Reconstructed meridional wind at cell centers, vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [m s**-1]
-* umeridional_6km
-* umeridional_surface
-* updraft_helicity_max
-* uzonal_1km
-* uzonal_200,250,500,700,850,925hPa Reconstructed zonal wind at cell centers, vertically interpolated to 200, 250, 500, 700, 850, 925 hPa [m s**-1]
-* uzonal_6km
-* uzonal_surface
-* v10  10-meter meridional wind  [m s**-1]
-* vorticity_200,250,500,700,850,925hPa
-* w_200,250,500,700,850,925hPa
-* w_velocity_max
-* wind_speed_level1_max
-* z_isobaric
-
-# FV3
+# Variáveis disponíveis no diretório do GAM na área DMDDADOS
+## Variáveis para o FV3
 * crain instantaneous categorical rain [number]
 * dlwrf instantaneous sfc downward lw flux [w/m**2]
 * dswrf instantaneous sfc downward sw flux [w/m**2]
@@ -157,7 +107,7 @@ O caso foi executado com duas diferentes condições iniciais: ERA5 e GFS. Os re
 * vtype vegetation type in integer 1-13 [number]
 * weasd surface snow water equivalent [Kg/m**2]
 
-# MPAS
+## Variáveis para o MPAS
 * height_200hPa	Geometric height interpolated to 200 hPa [m]
 * height_250hPa	Geometric height interpolated to 250 hPa [m]
 * height_500hPa	Geometric height interpolated to 500 hPa [m]
@@ -203,7 +153,7 @@ us surface u-wind [m/sec]
 </head>
 <body>
 
-Variáveis | FV3 | MPAS
+Variáveis disponíveis  | FV3 | MPAS
 -- | -- | --
 crain instantaneous categorical rain [number] |  |  
 dlwrf instantaneous sfc downward lw flux [w/m**2] |  |  
