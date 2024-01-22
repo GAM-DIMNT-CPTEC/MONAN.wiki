@@ -1,4 +1,4 @@
-# Utilização das análises do GFS
+``# Utilização das análises do GFS
 
 Passo a passo de como gerar as condições iniciais (CI) do MPAS utilizando as análises do GFS
 
@@ -12,7 +12,7 @@ Será gerado o arquivo GFS2:2021-06-01_00 (arquivo intermediário em formato bin
 
 3. A seguir o executável init_atmosphere_modelo (pre-processamento do MPAS) será executado para gerar a condição inicial. O namelist namelist.init_atmosphere é modificado basicamente para se adequar às características do dado do NCEP (níveis verticais) e resolução espacial 
 
-... 
+`... 
 &dimensions
     config_nvertlevels = 55
     config_nsoillevels = 4
@@ -24,7 +24,7 @@ Será gerado o arquivo GFS2:2021-06-01_00 (arquivo intermediário em formato bin
 ...
 &decomposition
     config_block_decomp_file_prefix = 'x1.1024002.graph.info.part.'     ! <===== 1024002 ~ 24 km 
-/
+/`
 
 4. Os namelist e scripts para rodar o MPAS com CI do NCEP são disponíveis em:
 
