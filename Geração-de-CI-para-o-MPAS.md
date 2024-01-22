@@ -12,19 +12,31 @@ Será gerado o arquivo GFS2:2021-06-01_00 (arquivo intermediário em formato bin
 
 3. A seguir o executável init_atmosphere_modelo (pre-processamento do MPAS) será executado para gerar a condição inicial. O namelist namelist.init_atmosphere é modificado basicamente para se adequar às características do dado do NCEP (níveis verticais) e resolução espacial 
 
-... 
-&dimensions
-    config_nvertlevels = 55
-    config_nsoillevels = 4
-    config_nfglevels = 35                ! <====== # levels
-    config_nfgsoillevels = 4
-/
-...      
-   config_met_prefix = 'GFS2'            ! <====== prefix (como usado no WRF 7km)
-...
-&decomposition
-    config_block_decomp_file_prefix = 'x1.1024002.graph.info.part.'     ! <===== 1024002 ~ 24 km 
-/
+`... `
+
+`&dimensions`
+
+    `config_nvertlevels = 55`
+
+    `config_nsoillevels = 4`
+
+    `config_nfglevels = 35                ! <====== # levels`
+
+    `config_nfgsoillevels = 4`
+
+`/`
+
+`...      `
+
+   `config_met_prefix = 'GFS2'            ! <====== prefix (como usado no WRF 7km)`
+
+`...`
+
+`&decomposition`
+
+    `config_block_decomp_file_prefix = 'x1.1024002.graph.info.part.'     ! <===== 1024002 ~ 24 km `
+
+`/`
 
 4. Os namelist e scripts para rodar o MPAS com CI do NCEP são disponíveis em:
 
